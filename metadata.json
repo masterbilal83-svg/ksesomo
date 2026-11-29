@@ -1,0 +1,6 @@
+{
+  "name": "FRAMEKIT",
+  "description": "Global personal web identity platform. One link. Your whole digital world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

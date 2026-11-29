@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --fk-canvas: #fafafb;
+  --fk-surface: #ffffff;
+  --fk-surface-muted: #f4f4f6;
+  --fk-ink: #0f172a;
+  --fk-graphite: #475569;
+  --fk-border: #e2e8f0;
+  --fk-accent: #4f46e5;
+  --fk-accent-hover: #4338ca;
+  --fk-accent-ink: #ffffff;
+  --fk-font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", "Segoe UI", "SF Pro Display", system-ui, -apple-system, sans-serif;
+  --fk-font-serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --fk-font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.dark {
+  --fk-canvas: #09090b;
+  --fk-surface: #111115;
+  --fk-surface-muted: #18181d;
+  --fk-ink: #f4f4f5;
+  --fk-graphite: #a1a1aa;
+  --fk-border: #27272a;
+  --fk-accent: #6366f1;
+  --fk-accent-hover: #818cf8;
+  --fk-accent-ink: #ffffff;
+}
+
+html {
+  font-family: var(--fk-font-sans);
+  background-color: var(--fk-canvas);
+  color: var(--fk-ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--fk-canvas);
+  color: var(--fk-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: var(--fk-font-serif);
+}
+
+.font-tabular {
+  font-family: var(--fk-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

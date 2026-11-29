@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.netlify/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.local_private_uploads/
+public/local_dev_uploads/
+
